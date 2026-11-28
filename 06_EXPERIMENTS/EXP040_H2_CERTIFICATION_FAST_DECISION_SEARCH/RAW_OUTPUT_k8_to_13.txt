@@ -1,0 +1,12 @@
+L=257 k=8 B=0 feasible=1 nodes=116 time=0.0s
+L=258 k=8 B=0 feasible=0 nodes=9376 time=0.0s
+L=365 k=9 B=0 feasible=1 nodes=6930 time=0.0s
+L=366 k=9 B=0 feasible=0 nodes=40342 time=0.0s
+L=449 k=10 B=0 feasible=1 nodes=14944 time=0.0s
+L=450 k=10 B=0 feasible=0 nodes=498028 time=0.3s
+L=569 k=11 B=0 feasible=1 nodes=88747 time=0.1s
+L=570 k=11 B=0 feasible=0 nodes=4227076 time=3.4s
+L=707 k=12 B=0 feasible=1 nodes=2415984 time=2.2s
+L=708 k=12 B=0 feasible=0 nodes=26258422 time=23.3s
+L=893 k=13 B=0 feasible=1 nodes=4101637 time=4.3s
+L=894 k=13 B=0 feasible=0 nodes=145955176 time=167.6s
