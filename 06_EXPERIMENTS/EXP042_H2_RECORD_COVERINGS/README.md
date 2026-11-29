@@ -10,3 +10,13 @@
 * So the record length is set by one or a handful of isolated extremal configurations.
 
 **Interpretation (inference, not proved).** The value h2(k) is not an average quantity; it is the length at which the last rare covering disappears. That is consistent with the irregular early values and with a smooth trend only emerging later, and it means that a proof of an upper bound cannot rest on typical behaviour of random choices. I did not find an arithmetic cause for the k = 6 jump; the count shows it is a rare configuration, which is a description, not an explanation. The number of record coverings is a candidate quantity to track for larger k.
+
+## Addendum (30 Nov 2026): counts for k = 3..13 with the enumerating search
+
+`03_CODE/h2_record_coverings_count_bb.cpp` is the fast decision search (EXP040) changed to count every choice that covers [1, h2(k) - 1] (when everything is already covered it multiplies the number of class choices of the unassigned primes). It reproduces the exhaustive counts above for k = 3..7 and extends them (`RAW_OUTPUT_counts_k3_to_13.txt`):
+
+| k | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+|---|---|---|---|---|---|---|---|----|----|----|----|
+| number of record coverings | 1 | 6 | 1 | 1 | 4 | 2 | 2 | 14 | 8 | 4 | 1 |
+
+The record is reached by very few choices at every k up to 13 (at most 14), while the search space grows to about 10^20 choices; at k = 13 exactly one choice reaches it. Each non-symmetric covering has a mirror image, so the counts are mostly even; the odd counts (k = 3, 5, 6, 13) contain a mirror-symmetric covering. These are exact counts under the covering model; they say how isolated the extremal configurations are and nothing about H.
