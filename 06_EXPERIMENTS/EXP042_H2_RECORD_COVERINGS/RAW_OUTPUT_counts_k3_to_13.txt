@@ -1,0 +1,11 @@
+k=3 L=17 B=0 coverings(all choices)=1 nodes=10
+k=4 L=29 B=0 coverings(all choices)=6 nodes=22
+k=5 L=65 B=0 coverings(all choices)=1 nodes=42
+k=6 L=149 B=0 coverings(all choices)=1 nodes=96
+k=7 L=191 B=0 coverings(all choices)=4 nodes=1262
+k=8 L=257 B=0 coverings(all choices)=2 nodes=9883
+k=9 L=365 B=0 coverings(all choices)=2 nodes=41788
+k=10 L=449 B=0 coverings(all choices)=14 nodes=514197
+k=11 L=569 B=0 coverings(all choices)=8 nodes=4337862
+k=12 L=707 B=0 coverings(all choices)=4 nodes=26762352
+k=13 L=893 B=0 coverings(all choices)=1 nodes=148521429
