@@ -36,3 +36,4 @@ Next free ID: **EXP029**. Raw data for EXP001–EXP005 lives in `04_RAW_DATA/`; 
 | EXP040 | h2(k) certified for k=8..14 by a fast decision search (k=12..14 newly reproduced; k=11 in 3.4 s) | exact finite check (reproduces the published table; one implementation) | h2_cover_decision_bb.cpp |
 | EXP041 | growth fit of the known h2(k) values (k<=21) against two laws; fitted exponent about 1.7 to 1.8 and falling ratio h2/p_k^2 | heuristic extrapolation, not a proof | h2_growth_fit.py |
 | EXP042 | count of coverings reaching the record length h2(k)-1 for k=3..7 (1, 6, 1, 1, 4) and out-of-sample residuals of the h2 fit | exact finite counts plus descriptive statistics | h2_record_coverings_count.py |
+| EXP043 | relative error of the Hardy-Littlewood prediction for G(n), all even n <= 10^7: sd about n^-0.38, worst error 1.75% near 10^7 | validated measurement plus fit (heuristic reading) | hl_error_term_1e7.py, hl_error_term_fit.py |
