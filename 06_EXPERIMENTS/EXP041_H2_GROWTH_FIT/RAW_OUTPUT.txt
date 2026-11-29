@@ -1,0 +1,33 @@
+== fit on k >= 6 (n=16)
+ A: h ~ C p^a   a=1.704 +/-0.035  C=1.667  resid sd=0.073
+    p=100 predicted h2/p^2 = 0.427
+    p=1000 predicted h2/p^2 = 0.216
+    p=10000 predicted h2/p^2 = 0.109
+    p=1e+06 predicted h2/p^2 = 0.028
+ B: h ~ C p (ln p)^beta  beta=2.392 +/-0.150  C=1.010 resid sd=0.091
+    p=100 predicted h2/p^2 = 0.390
+    p=1000 predicted h2/p^2 = 0.103
+    p=10000 predicted h2/p^2 = 0.020
+    p=1e+06 predicted h2/p^2 = 0.001
+== fit on k >= 9 (n=13)
+ A: h ~ C p^a   a=1.768 +/-0.049  C=1.299  resid sd=0.063
+    p=100 predicted h2/p^2 = 0.446
+    p=1000 predicted h2/p^2 = 0.261
+    p=10000 predicted h2/p^2 = 0.153
+    p=1e+06 predicted h2/p^2 = 0.053
+ B: h ~ C p (ln p)^beta  beta=2.853 +/-0.200  C=0.540 resid sd=0.068
+    p=100 predicted h2/p^2 = 0.421
+    p=1000 predicted h2/p^2 = 0.134
+    p=10000 predicted h2/p^2 = 0.030
+    p=1e+06 predicted h2/p^2 = 0.001
+== fit on k >= 11 (n=11)
+ A: h ~ C p^a   a=1.791 +/-0.055  C=1.185  resid sd=0.050
+    p=100 predicted h2/p^2 = 0.453
+    p=1000 predicted h2/p^2 = 0.280
+    p=10000 predicted h2/p^2 = 0.173
+    p=1e+06 predicted h2/p^2 = 0.066
+ B: h ~ C p (ln p)^beta  beta=3.068 +/-0.217  C=0.402 resid sd=0.050
+    p=100 predicted h2/p^2 = 0.435
+    p=1000 predicted h2/p^2 = 0.151
+    p=10000 predicted h2/p^2 = 0.036
+    p=1e+06 predicted h2/p^2 = 0.001
